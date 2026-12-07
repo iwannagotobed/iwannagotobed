@@ -30,6 +30,7 @@ I am interested in AI infrastructure and MLOps, and aspire to build AI systems t
 <p>
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
 </p>
 
 <strong>Data Engineering</strong><br />
@@ -58,6 +59,9 @@ I am interested in AI infrastructure and MLOps, and aspire to build AI systems t
 
 - [PR #51664](https://github.com/vllm-project/vllm/pull/51664) — Fixed Helm chart resource references<br />
   Ensured that Deployments, Services, and HPAs consistently reference release-specific resources when using custom labels and autoscaling.
+
+- [PR #8144](https://github.com/vllm-project/semantic-router/pull/8144) — Added API key authentication to the chat CLI<br />
+  Enabled authenticated requests to API-key-protected Router listeners using an environment variable and a Bearer authorization header.
 
 ## 🏅 Certifications
 
